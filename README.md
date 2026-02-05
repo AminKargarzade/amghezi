@@ -1,2 +1,6 @@
 # amghezi
-Yek gav daram amghezi
+
+ye gav daram chejoore
+
+shiresho bordan hendestoon....
+
